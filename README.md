@@ -1,0 +1,67 @@
+# Binary Constant-Weight Code Records — `A(n, d, w)`
+
+**Author:** Mus'ab Banat (Jordan)  
+**Date:** December 19, 2026  
+**Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
+**Status:** Submitted to `aeb@cwi.nl` on December 19, 2026
+
+> النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
+
+---
+
+## Summary of 11 New Lower Bounds (+113 Codewords Total)
+
+Each file in [`codes/`](codes/) gives an explicit binary constant-weight code of length `n`, constant Hamming weight `w`, and minimum pairwise Hamming distance at least `d`, stored in Brouwer's standard `$BASE=16` format (one hexadecimal codeword per line).
+
+| `A(n, d, w)` | Prior Table LB | New LB | Gain | Upper Bound | Certificate | Pairs Checked |
+|---|---:|---:|---:|---:|---|---:|
+| `A(40, 14, 14)` | `500` | **`537`** | **`+37`** | open | [`codes/a40.14.14.537H`](codes/a40.14.14.537H) | `143,916` |
+| `A(38, 14, 14)` | `403` | **`437`** | **`+34`** | open | [`codes/a38.14.14.437H`](codes/a38.14.14.437H) | `95,266` |
+| `A(39, 14, 14)` | `457` | **`478`** | **`+21`** | open | [`codes/a39.14.14.478H`](codes/a39.14.14.478H) | `114,003` |
+| `A(38, 8, 6)` | `318` | **`325`** | **`+7`** | `411` | [`codes/a38.8.6.325H`](codes/a38.8.6.325H) | `52,650` |
+| `A(29, 8, 7)` | `368` | **`374`** | **`+6`** | `617` | [`codes/a29.8.7.374H`](codes/a29.8.7.374H) | `69,751` |
+| `A(54, 10, 7)` | `505` | **`507`** | **`+2`** | `678` | [`codes/a54.10.7.507H`](codes/a54.10.7.507H) | `128,271` |
+| `A(41, 8, 7)` | `1408` | **`1410`** | **`+2`** | `2729` | [`codes/a41.8.7.1410H`](codes/a41.8.7.1410H) | `993,345` |
+| `A(53, 10, 7)` | `500` | **`501`** | **`+1`** | `651` | [`codes/a53.10.7.501H`](codes/a53.10.7.501H) | `125,250` |
+| `A(37, 8, 7)` | `917` | **`918`** | **`+1`** | `1776` | [`codes/a37.8.7.918H`](codes/a37.8.7.918H) | `420,903` |
+| `A(38, 8, 7)` | `1059` | **`1060`** | **`+1`** | `1905` | [`codes/a38.8.7.1060H`](codes/a38.8.7.1060H) | `561,270` |
+| `A(33, 8, 7)` | `564` | **`565`** | **`+1`** | `1079` | [`codes/a33.8.7.565H`](codes/a33.8.7.565H) | `159,330` |
+
+**Total pairs verified:** `2,863,955`
+
+---
+
+## Method
+
+All 11 constructions were discovered via seeded bit-swap tabu search (following Rosin 2026 and Echols 2026), warm-started from existing codes in Brouwer's `cwc/` repository and via sequential lengthening from neighboring improved codes:
+- `A(39, 14, 14) >= 478` was seeded by lengthening our new `A(38, 14, 14) >= 437`.
+- `A(40, 14, 14) >= 537` was seeded by lengthening our new `A(39, 14, 14) >= 478`.
+- `A(54, 10, 7) >= 507` was seeded by lengthening `A(53, 10, 7) >= 500`.
+
+---
+
+## Independent Verification
+
+Every file in `codes/` was checked independently with two separate pairwise verifiers confirming:
+1. Exact codeword count `M` and uniqueness (no duplicates).
+2. Exact bit length `<= n` and constant Hamming weight `= w`.
+3. Minimum Hamming distance `>= d` across **all** `M(M-1)/2` distinct pairs.
+4. Negative-control rejection tests (single bit flip breaking weight, duplicated codeword, and distinct codeword with distance `2 < 14`).
+
+To reproduce the checks locally:
+
+```bash
+cd codes && sha256sum -c SHA256SUMS.txt && cd ..
+g++ -O3 -std=c++20 verify/verify_hex.cpp -o verify_hex
+./verify_hex codes/a40.14.14.537H 40 14 14 537
+```
+
+---
+
+## ملخص عربي سريع
+
+توثّق هذه الصفحة **١١ رقماً قياسياً عالمياً جديداً** (بإجمالي **+١١٣ سلسلة جديدة**) في جدول أندريس بروور العالمي للرموز الثنائية ذات الوزن الثابت `A(n, d, w)`، وتم التحقق من جميع الأزواج الـ `2,863,955` عبر أداتَي تدقيق منفصلتَين مع بصمات تحقق كاملة في `codes/SHA256SUMS.txt`. للاطّلاع على الشرح العربي الكامل المبسّط، راجع [README_AR.md](README_AR.md).
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
