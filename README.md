@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Submitted to `aeb@cwi.nl` on December 19, 2026
+**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -28,6 +28,23 @@ Each file in [`codes/`](codes/) gives an explicit binary constant-weight code of
 | `A(33, 8, 7)` | `564` | **`565`** | **`+1`** | `1079` | [`codes/a33.8.7.565H`](codes/a33.8.7.565H) | `159,330` |
 
 **Total pairs verified:** `2,863,955`
+
+**Update (Dec 20, 2026):** all 11 values above are now listed in Brouwer's table with the label `Ban` (table last-modified `Sat, 19 Dec 2026 22:50:48 GMT`).
+
+---
+
+## Wave 2 — 4 Further Improvements (December 20, 2026)
+
+Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (which already includes Wave 1):
+
+| `A(n, d, w)` | Table LB | New LB | Gain | Upper Bound | Certificate | Pairs Checked |
+|---|---:|---:|---:|---:|---|---:|
+| `A(29, 8, 7)` | `374` Ban | **`378`** | **`+4`** | `617` | [`codes/a29.8.7.378H`](codes/a29.8.7.378H) | `71,253` |
+| `A(38, 14, 14)` | `437` Ban | **`438`** | **`+1`** | open | [`codes/a38.14.14.438H`](codes/a38.14.14.438H) | `95,703` |
+| `A(39, 14, 14)` | `478` Ban | **`479`** | **`+1`** | open | [`codes/a39.14.14.479H`](codes/a39.14.14.479H) | `114,481` |
+| `A(29, 12, 14)` | `176` Sta | **`177`** | **`+1`** | `492` | [`codes/a29.12.14.177H`](codes/a29.12.14.177H) | `15,576` |
+
+**Wave 2 pairs verified:** `297,013`. Same method (seeded bit-swap tabu search warm-started from the previous best codes), same two-verifier check plus negative controls.
 
 ---
 
