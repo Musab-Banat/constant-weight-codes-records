@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026
+**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Wave 3 verified & packaged Dec 20, 2026
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -45,6 +45,27 @@ Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (which alread
 | `A(29, 12, 14)` | `176` Sta | **`177`** | **`+1`** | `492` | [`codes/a29.12.14.177H`](codes/a29.12.14.177H) | `15,576` |
 
 **Wave 2 pairs verified:** `297,013`. Same method (seeded bit-swap tabu search warm-started from the previous best codes), same two-verifier check plus negative controls.
+
+---
+
+## Wave 3 — 10 Further Improvements (+83 Codewords Total, December 20, 2026)
+
+Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT`:
+
+| `A(n, d, w)` | Table LB | New LB | Gain | Upper Bound | Certificate | Pairs Checked |
+|---|---:|---:|---:|---:|---|---:|
+| `A(47, 8, 8)` | `10995` Por | **`11027`** | **`+32`** | open | [`codes/a47.8.8.11027H`](codes/a47.8.8.11027H) | `60,791,851` |
+| `A(48, 8, 8)` | `13194` Por | **`13218`** | **`+24`** | open | [`codes/a48.8.8.13218H`](codes/a48.8.8.13218H) | `87,351,153` |
+| `A(51, 8, 7)` | `3819` Yu | **`3826`** | **`+7`** | `7038` | [`codes/a51.8.7.3826H`](codes/a51.8.7.3826H) | `7,317,225` |
+| `A(52, 8, 7)` | `4018` Yu | **`4024`** | **`+6`** | `7577` | [`codes/a52.8.7.4024H`](codes/a52.8.7.4024H) | `8,094,276` |
+| `A(43, 8, 8)` | `6447` Hu | **`6451`** | **`+4`** | open | [`codes/a43.8.8.6451H`](codes/a43.8.8.6451H) | `20,804,475` |
+| `A(45, 8, 8)` | `8271` Moy | **`8274`** | **`+3`** | open | [`codes/a45.8.8.8274H`](codes/a45.8.8.8274H) | `34,225,401` |
+| `A(59, 6, 5)` | `2897` Pat | **`2900`** | **`+3`** | `3233` | [`codes/a59.6.5.2900H`](codes/a59.6.5.2900H) | `4,203,550` |
+| `A(32, 10, 15)` | `2688` Por | **`2690`** | **`+2`** | `26361` | [`codes/a32.10.15.2690H`](codes/a32.10.15.2690H) | `3,616,705` |
+| `A(31, 8, 8)` | `1376` Piv | **`1377`** | **`+1`** | open | [`codes/a31.8.8.1377H`](codes/a31.8.8.1377H) | `947,376` |
+| `A(59, 8, 7)` | `6820` Yu | **`6821`** | **`+1`** | `12870` | [`codes/a59.8.7.6821H`](codes/a59.8.7.6821H) | `23,259,610` |
+
+**Wave 3 pairs verified:** `250,611,622`. Checked with two separate pairwise verifiers (binary + `$BASE=16` C++), an additional arbitrary-precision Python hex check, and negative-control corruption tests. Built with a scaled OpenMP incremental-climbing bit-swap tabu solver with exact 2-hop ejection moves (targeting `M > 5500` codes such as `Por`/`g`/`Yu`/`Hu`/`Moy`/`Pat`/`Piv` records). Shortening `a48.8.8.13218H` also yields a separate `A(47, 8, 8) >= 11020`, while direct search reached `11027`.
 
 ---
 
