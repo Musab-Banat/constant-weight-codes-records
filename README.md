@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3+4 batch (+129 codewords) verified & held for next spaced email (~Dec 24–25, 2026)
+**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3–5 batch (11 records, +196 codewords) verified & held for next spaced email (~Dec 24–25, 2026)
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -48,24 +48,25 @@ Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (which alread
 
 ---
 
-## Combined Wave 3 + Wave 4 — 10 Improvements (+129 Codewords Total, December 20, 2026)
+## Combined Wave 3–5 — 11 Improvements (+196 Codewords Total, December 21, 2026)
 
 Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (held until ~Dec 24–25, 2026 to space correspondence as requested by Brouwer):
 
 | `A(n, d, w)` | Table LB | New LB | Gain | Upper Bound | Certificate | Pairs Checked |
 |---|---:|---:|---:|---:|---|---:|
-| `A(47, 8, 8)` | `10995` Por | **`11051`** | **`+56`** | open | [`codes/a47.8.8.11051H`](codes/a47.8.8.11051H) | `61,056,775` |
-| `A(48, 8, 8)` | `13194` Por | **`13235`** | **`+41`** | open | [`codes/a48.8.8.13235H`](codes/a48.8.8.13235H) | `87,575,995` |
+| `A(47, 8, 8)` | `10995` Por | **`11083`** | **`+88`** | open | [`codes/a47.8.8.11083H`](codes/a47.8.8.11083H) | `61,410,903` |
+| `A(48, 8, 8)` | `13194` Por | **`13264`** | **`+70`** | open | [`codes/a48.8.8.13264H`](codes/a48.8.8.13264H) | `87,960,216` |
 | `A(51, 8, 7)` | `3819` Yu | **`3826`** | **`+7`** | `7038` | [`codes/a51.8.7.3826H`](codes/a51.8.7.3826H) | `7,317,225` |
-| `A(52, 8, 7)` | `4018` Yu | **`4024`** | **`+6`** | `7577` | [`codes/a52.8.7.4024H`](codes/a52.8.7.4024H) | `8,094,276` |
+| `A(52, 8, 7)` | `4018` Yu | **`4025`** | **`+7`** | `7577` | [`codes/a52.8.7.4025H`](codes/a52.8.7.4025H) | `8,098,300` |
 | `A(45, 8, 8)` | `8271` Moy | **`8277`** | **`+6`** | open | [`codes/a45.8.8.8277H`](codes/a45.8.8.8277H) | `34,250,226` |
 | `A(43, 8, 8)` | `6447` Hu | **`6452`** | **`+5`** | open | [`codes/a43.8.8.6452H`](codes/a43.8.8.6452H) | `20,810,926` |
+| `A(59, 8, 7)` | `6820` Yu | **`6825`** | **`+5`** | `12870` | [`codes/a59.8.7.6825H`](codes/a59.8.7.6825H) | `23,286,900` |
 | `A(59, 6, 5)` | `2897` Pat | **`2900`** | **`+3`** | `3233` | [`codes/a59.6.5.2900H`](codes/a59.6.5.2900H) | `4,203,550` |
 | `A(32, 10, 15)` | `2688` Por | **`2690`** | **`+2`** | `26361` | [`codes/a32.10.15.2690H`](codes/a32.10.15.2690H) | `3,616,705` |
-| `A(59, 8, 7)` | `6820` Yu | **`6822`** | **`+2`** | `12870` | [`codes/a59.8.7.6822H`](codes/a59.8.7.6822H) | `23,266,431` |
+| `A(57, 8, 7)` | `6235` Yu | **`6237`** | **`+2`** | `10862` | [`codes/a57.8.7.6237H`](codes/a57.8.7.6237H) | `19,446,966` |
 | `A(31, 8, 8)` | `1376` Piv | **`1377`** | **`+1`** | open | [`codes/a31.8.8.1377H`](codes/a31.8.8.1377H) | `947,376` |
 
-**Combined Wave 3+4 pairs verified:** `251,139,485`. Checked with two separate pairwise verifiers (binary + `$BASE=16` C++), an additional arbitrary-precision Python hex check, and negative-control corruption tests. Wave 4 added `+46` codewords on top of Wave 3 via coordinate-descent min-deficit candidate generation, 2-swap and 3-hop ejection escapes, and pocket ruin-and-recreate (up to 8 nearest neighbors). Shortening `a48.8.8.13235H` also yields a separate `A(47, 8, 8) >= 11035`, while direct search reached `11051`.
+**Combined Wave 3–5 pairs verified:** `271,349,293`. Checked with two separate pairwise verifiers (binary + `$BASE=16` C++), an additional arbitrary-precision Python hex check, and negative-control corruption tests. Wave 5 added `+67` codewords on top of Wave 4 (including the 11th cell `A(57, 8, 7)`, which resisted Waves 3 and 4) via zero-conflict crystal diffusion with `2-swap` moves, greedy smart-candidate insertion, and guided tabu / multi-hop ejection search. Shortening `a48.8.8.13264H` also yields a separate `A(47, 8, 8) >= 11060`, while direct search reached `11083`.
 
 ---
 
