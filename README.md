@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3–8 batch (13 records, +279 codewords) verified & held for next spaced email (~Dec 24–25, 2026)
+**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3–9 batch (15 records, +287 codewords) verified & held for next spaced email (~Dec 24–25, 2026)
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -48,7 +48,7 @@ Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (which alread
 
 ---
 
-## Combined Wave 3–8 — 13 Improvements (+279 Codewords Total, December 21, 2026)
+## Combined Wave 3–9 — 15 Improvements (+287 Codewords Total, December 21, 2026)
 
 Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (held until ~Dec 24–25, 2026 to space correspondence as requested by Brouwer):
 
@@ -61,14 +61,16 @@ Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (held until ~
 | `A(52, 8, 7)` | `4018` Yu | **`4025`** | **`+7`** | `7577` | [`codes/a52.8.7.4025H`](codes/a52.8.7.4025H) | `8,098,300` |
 | `A(43, 8, 8)` | `6447` Hu | **`6453`** | **`+6`** | open | [`codes/a43.8.8.6453H`](codes/a43.8.8.6453H) | `20,817,378` |
 | `A(59, 8, 7)` | `6820` Yu | **`6825`** | **`+5`** | `12870` | [`codes/a59.8.7.6825H`](codes/a59.8.7.6825H) | `23,286,900` |
+| `A(27, 8, 12)` | `3399` Fra | **`3404`** | **`+5`** | `10460` | [`codes/a27.8.12.3404H`](codes/a27.8.12.3404H) | `5,791,906` |
 | `A(59, 6, 5)` | `2897` Pat | **`2900`** | **`+3`** | `3233` | [`codes/a59.6.5.2900H`](codes/a59.6.5.2900H) | `4,203,550` |
+| `A(26, 8, 12)` | `3108` Šim | **`3111`** | **`+3`** | `6741` | [`codes/a26.8.12.3111H`](codes/a26.8.12.3111H) | `4,837,605` |
 | `A(32, 10, 15)` | `2688` Por | **`2690`** | **`+2`** | `26361` | [`codes/a32.10.15.2690H`](codes/a32.10.15.2690H) | `3,616,705` |
 | `A(57, 8, 7)` | `6235` Yu | **`6237`** | **`+2`** | `10862` | [`codes/a57.8.7.6237H`](codes/a57.8.7.6237H) | `19,446,966` |
 | `A(31, 8, 8)` | `1376` Piv | **`1377`** | **`+1`** | open | [`codes/a31.8.8.1377H`](codes/a31.8.8.1377H) | `947,376` |
 | `A(60, 10, 8)` | `3138` Yu | **`3139`** | **`+1`** | `6697` | [`codes/a60.10.8.3139H`](codes/a60.10.8.3139H) | `4,925,091` |
 | `A(54, 10, 7)` | `507` Ban | **`508`** | **`+1`** | `678` | [`codes/a54.10.7.508H`](codes/a54.10.7.508H) | `128,778` |
 
-**Combined Wave 3–8 pairs verified:** `277,275,420`. Checked with two separate pairwise verifiers (binary Python + `$BASE=16` C++), an additional arbitrary-precision hex format/weight check, and negative-control corruption tests. Wave 8 opened 2 brand-new cells (`A(60, 10, 8) >= 3139` in 2.4s, and `A(54, 10, 7) >= 508` beating our own Wave 1 `Ban` entry in 3.4s) and pushed `A(47, 8, 8)` to `11109` (`+114`). Shortening `a48.8.8.13290H` also yields a separate `A(47, 8, 8) >= 11077`, while direct search reached `11109`.
+**Combined Wave 3–9 pairs verified:** `287,904,931`. Checked with two separate pairwise verifiers (binary Python + `$BASE=16` C++), an additional arbitrary-precision hex format/weight check, and negative-control corruption tests. Wave 9 opened 2 brand-new cells in the `d=8, w=12` family (`A(27, 8, 12) >= 3404`, `+5` over `3399 Fra`, and `A(26, 8, 12) >= 3111`, `+3` over `3108 Šim`, both with no competing 2026 claims). Shortening `a48.8.8.13290H` also yields a separate `A(47, 8, 8) >= 11077`, while direct search reached `11109`.
 
 ---
 
