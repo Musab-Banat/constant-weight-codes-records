@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3–17 batch (20 records, +331 codewords vs live table / +329 vs live+Wave 2) verified & held locally until next spaced email (~Dec 24–25, 2026)
+**Status:** Wave 1 listed in the table (Dec 19, 2026); Wave 2 submitted Dec 20, 2026; Combined Wave 3–18 batch (20 records, +335 codewords vs live table / +333 vs live+Wave 2) verified & held locally until Dec 25, 2026 email
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -48,9 +48,9 @@ Compared with the live table as of `Sat, 19 Dec 2026 22:50:48 GMT` (which alread
 
 ---
 
-## Combined Wave 3–17 — 20 Improvements (+331 Codewords vs Live Table, December 23, 2026)
+## Combined Wave 3–18 — 20 Improvements (+335 Codewords vs Live Table, December 24, 2026)
 
-Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `Wed, 23 Dec 2026 18:11:39 GMT`; held locally until ~Dec 24–25, 2026 to space correspondence as requested by Brouwer):
+Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `Thu, 24 Dec 2026 11:12:50 GMT`; held locally until Dec 25, 2026 to space correspondence as requested by Brouwer):
 
 | `A(n, d, w)` | Table LB | New LB | Gain | Upper Bound | Certificate | Pairs Checked |
 |---|---:|---:|---:|---:|---|---:|
@@ -61,21 +61,21 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 | `A(51, 8, 7)` | `3819` Yu | **`3826`** | **`+7`** | `7038` | [`codes/a51.8.7.3826H`](codes/a51.8.7.3826H) | `7,317,225` |
 | `A(52, 8, 7)` | `4018` Yu | **`4025`** | **`+7`** | `7577` | [`codes/a52.8.7.4025H`](codes/a52.8.7.4025H) | `8,098,300` |
 | `A(45, 6, 5)` | `1289` She | **`1296`** | **`+7`** | `1386` | [`codes/a45.6.5.1296H`](codes/a45.6.5.1296H) | `839,160` |
+| `A(59, 8, 7)` | `6820` Yu | **`6827`** | **`+7`** | `12870` | [`codes/a59.8.7.6827H`](codes/a59.8.7.6827H) | `23,300,551` |
 | `A(43, 8, 8)` | `6447` Hu | **`6453`** | **`+6`** | open | [`codes/a43.8.8.6453H`](codes/a43.8.8.6453H) | `20,817,378` |
-| `A(59, 8, 7)` | `6820` Yu | **`6825`** | **`+5`** | `12870` | [`codes/a59.8.7.6825H`](codes/a59.8.7.6825H) | `23,286,900` |
 | `A(40, 14, 14)` | `537` Ban | **`542`** | **`+5`** | open | [`codes/a40.14.14.542H`](codes/a40.14.14.542H) | `146,611` |
 | `A(57, 8, 7)` | `6235` Yu | **`6239`** | **`+4`** | `10862` | [`codes/a57.8.7.6239H`](codes/a57.8.7.6239H) | `19,459,441` |
 | `A(59, 6, 5)` | `2897` Pat | **`2900`** | **`+3`** | `3233` | [`codes/a59.6.5.2900H`](codes/a59.6.5.2900H) | `4,203,550` |
 | `A(26, 8, 12)` | `3108` Šim | **`3111`** | **`+3`** | `6741` | [`codes/a26.8.12.3111H`](codes/a26.8.12.3111H) | `4,837,605` |
+| `A(54, 10, 7)` | `507` Ban | **`510`** | **`+3`** | `678` | [`codes/a54.10.7.510H`](codes/a54.10.7.510H) | `129,795` |
 | `A(38, 14, 14)` | `437` Ban | **`440`** | **`+3`** *(+2 vs W2: `438`)* | open | [`codes/a38.14.14.440H`](codes/a38.14.14.440H) | `96,580` |
 | `A(39, 14, 14)` | `478` Ban | **`481`** | **`+3`** *(+2 vs W2: `479`)* | open | [`codes/a39.14.14.481H`](codes/a39.14.14.481H) | `115,440` |
 | `A(32, 10, 15)` | `2688` Por | **`2690`** | **`+2`** | `26361` | [`codes/a32.10.15.2690H`](codes/a32.10.15.2690H) | `3,616,705` |
 | `A(31, 8, 8)` | `1376` Piv | **`1377`** | **`+1`** | open | [`codes/a31.8.8.1377H`](codes/a31.8.8.1377H) | `947,376` |
 | `A(60, 10, 8)` | `3138` Yu | **`3139`** | **`+1`** | `6697` | [`codes/a60.10.8.3139H`](codes/a60.10.8.3139H) | `4,925,091` |
-| `A(54, 10, 7)` | `507` Ban | **`508`** | **`+1`** | `678` | [`codes/a54.10.7.508H`](codes/a54.10.7.508H) | `128,778` |
 | `A(25, 6, 11)` | `8817` Smi | **`8818`** | **`+1`** | `24630` | [`codes/a25.6.11.8818H`](codes/a25.6.11.8818H) | `38,874,153` |
 
-**Combined Wave 3–17 pairs verified:** `328,177,684`. Checked with two separate pairwise verifiers (binary Python + `$BASE=16` C++), an additional arbitrary-precision hex format/weight check, and negative-control corruption tests (duplicate line, single bit flip, and distance `< d`). The final `/goal` campaign added a brand-new 20th record **`A(25, 6, 11) >= 8818`** (`+1` over `8817 Smi`, UB `24630`), after the 19th record **`A(45, 6, 5) >= 1296`** (`+7` over `1289 She`, UB `1386`), pushing the combined batch to **`+331`** over the live table (`+329` net over live + Wave 2). The other two Wave 2 entries (`A(29, 8, 7) >= 378` and `A(29, 12, 14) >= 177`) remain unchanged. Cumulative gain across Waves 1+2+(3–17) over the pre-Wave-1 table is **`+449` codewords** (without double-counting). Shortening `a48.8.8.13290H` also yields a separate `A(47, 8, 8) >= 11077`, while direct search reached `11115`.
+**Combined Wave 3–18 pairs verified:** `328,192,352`. Checked with two separate pairwise verifiers (binary Python + `$BASE=16` C++), an additional arbitrary-precision hex format/weight check, and negative-control corruption tests (duplicate line, single bit flip, and distance `< d`). Wave 18 (sparse-coordinate-biased candidate seeding on unbalanced codes) added **`+4` further codewords** by upgrading **`A(54, 10, 7)`** from `508` to **`510`** (`+3` over live `507 Ban`, UB `678`) and **`A(59, 8, 7)`** from `6825` to **`6827`** (`+7` over live `6820 Yu`, UB `12870`), pushing the combined batch to **`+335`** over the live table (`+333` net over live + Wave 2). The other two Wave 2 entries (`A(29, 8, 7) >= 378` and `A(29, 12, 14) >= 177`) remain unchanged. Cumulative gain across Waves 1+2+(3–18) over the pre-Wave-1 table is **`+453` codewords** (without double-counting). Shortening `a48.8.8.13290H` also yields a separate `A(47, 8, 8) >= 11077`, while direct search reached `11115`.
 
 ---
 
