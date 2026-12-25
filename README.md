@@ -79,6 +79,21 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 
 ---
 
+## Wave 19 Follow-Up — 4 Further Improvements (+17 Codewords Beyond Dec 25, Local Hold)
+
+Discovered late December 25, 2026 via breakout local search ridge-jumping (`echols_bls.cpp`, sparse-biased seeding + periodic multi-word conflict-neighborhood kicks); held locally until ~Dec 29–30, 2026 to space correspondence after the Dec 25 submission (`Mon, 21 Dec 2026` table re-checked `Fri, 25 Dec 2026 23:09:53 GMT`):
+
+| `A(n, d, w)` | Live Table LB | Dec 25 Sent | Wave 19 LB | Extra Gain | Total vs Live | Certificate | Pairs Checked |
+|---|---:|---:|---:|---:|---:|---|---:|
+| `A(44, 8, 8)` | `7752` | — | **`7766`** | **`+14`** *(new #21)* | **`+14`** | [`codes/a44.8.8.7766H`](codes/a44.8.8.7766H) | `30,151,495` |
+| `A(47, 8, 8)` | `10995` Por | `11115` | **`11116`** | **`+1`** | **`+121`** | [`codes/a47.8.8.11116H`](codes/a47.8.8.11116H) | `61,777,170` |
+| `A(43, 8, 8)` | `6447` Hu | `6453` | **`6454`** | **`+1`** | **`+7`** | [`codes/a43.8.8.6454H`](codes/a43.8.8.6454H) | `20,823,831` |
+| `A(52, 8, 7)` | `4018` Yu | `4025` | **`4026`** | **`+1`** | **`+8`** | [`codes/a52.8.7.4026H`](codes/a52.8.7.4026H) | `8,102,325` |
+
+**Wave 19 pairs verified:** `120,854,821` (all four passed C++ `$BASE=16` pairwise verification plus 3-of-3 negative controls each, strict LF/width/sorted/unique audit, and exact binary-source matching; `a52.8.7.4026H` and `a43.8.8.6454H` additionally passed full binary `verify_code.py` checks). Across Waves 3–19 combined: **21 records, `+352` over live table (`+350` net vs live + Wave 2), `+470` cumulative since pre-Wave-1**.
+
+---
+
 ## Method
 
 All 11 constructions were discovered via seeded bit-swap tabu search (following Rosin 2026 and Echols 2026), warm-started from existing codes in Brouwer's `cwc/` repository and via sequential lengthening from neighboring improved codes:
