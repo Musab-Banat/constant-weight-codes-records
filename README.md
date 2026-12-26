@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 (11) & Dec 25 batch (20) **officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`, 27 cells live at `11:51:43 GMT`, **22 surviving** as of `Sat, 26 Dec 2026 18:24:01 GMT` after Dec 26 `Joy` & `Por` updates); **Wave 22 consolidated follow-up** (19 files, **`+1,162` codewords vs live**, `219,797,787` pairs, projecting **37 unique `Ban` cells**) verified & held locally until Dec 29–30, 2026 email (not pushed or sent yet)
+**Status:** Wave 1 (11) & Dec 25 batch (20) **officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`, 27 cells live at `11:51:43 GMT`, **22 surviving** as of `Sat, 26 Dec 2026 18:24:01 GMT` after Dec 26 `Joy` & `Por` updates); **Wave 23 consolidated follow-up** (24 files, **`+2,548` codewords vs live**, `297,782,193` pairs, projecting **42 unique `Ban` cells**) verified & held locally until Dec 29–30, 2026 email (not pushed or sent yet)
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -79,35 +79,40 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 
 ---
 
-## Dec 26 Table Publication + Wave 22 Consolidated Follow-Up (19 Files, +1,162 vs Live `18:24 GMT`, Local Hold)
+## Dec 26 Table Publication + Wave 23 Consolidated Follow-Up (24 Files, +2,548 vs Live `18:24 GMT`, Local Hold)
 
 - **Published officially (`Sat, 26 Dec 2026 11:51:43 GMT`):** all 20 records from the Dec 25 email went live on Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`), reaching **27 unique cells live under `Ban`**.
-- **Later Dec 26 table updates (`17:26 GMT` & `18:24:01 GMT`):** `Joy` (`Colby Joyes`) and `Por` (`Rafael Portugal Porto`) updated several entries, taking 5 of our cells (`A(27,8,12)`, `A(38,8,7)`, `A(41,8,7)`, `A(43,8,8)`, `A(45,8,8)`), leaving **22 surviving live `Ban` cells**.
-- **Wave 22 consolidated follow-up (held locally until ~Dec 29–30, 2026 — NOT emailed or pushed yet):** reclaims **all 5** cells, surpasses 10 additional live entries from Dec 26 (including `+449` on `A(45,8,8)` and `+193` on `A(42,8,7)`), upgrades 3 surviving `Ban` cells, and re-attaches the 2 remaining unpublished Dec 20 Wave 2 files — **19 files total, `+1,162` codewords vs. live `Andw.html` (`Sat, 26 Dec 2026 18:24:01 GMT`)**, projecting **37 unique `Ban` cells**:
+- **Later Dec 26 table updates (`17:26 GMT` & `18:24:01 GMT`):** `Joy` (`Colby Joyes`) and `Por` (`Rafael Portugal Porto`) updated several entries, taking 5 of our cells (`A(27,8,12)`, `A(38,8,7)`, `A(41,8,7)`, `A(43,8,8)`, `A(45,8,8)`), leaving **22 surviving live `Ban` cells** (table unchanged on re-check).
+- **Wave 23 consolidated follow-up (held locally until ~Dec 29–30, 2026 — NOT emailed or pushed yet):** via iterative coordinate shortening (zero-slice / one-slice drops), zero-padding extensions, and seeded tabu local search (`echols_bls.cpp`), Wave 23 more than doubles Wave 22! It reclaims **all 5** cells, adds **15 more new cells** (including `A(46,8,8) >= 10193` over `10002 Hu`, `A(39,8,8) >= 3550` over `3424 Lin`, `A(40,8,8) >= 4330` over `4267 Sma`, `A(39,8,7) >= 1310` over `1247 Gh`, and `A(18,4,7) >= 2163` over `2148 Por`), upgrades 3 surviving `Ban` cells, and re-attaches the 2 remaining unpublished Dec 20 Wave 2 files — **24 files total, `+2,548` codewords vs. live `Andw.html` (`Sat, 26 Dec 2026 18:24:01 GMT`)**, projecting **42 unique `Ban` cells**:
 
 | `A(n, d, w)` | Live LB (`18:24 GMT`) | New LB | Gain vs Live | Note | Certificate | Pairs Checked |
 |---|---:|---:|---:|---|---|---:|
-| `A(45, 8, 8)` | `9099` Por | **`9548`** | **`+449`** | reclaim | [`codes/a45.8.8.9548H`](codes/a45.8.8.9548H) | `45,577,378` |
+| `A(44, 8, 8)` | `8175` Por | **`8892`** | **`+717`** | new cell | [`codes/a44.8.8.8892H`](codes/a44.8.8.8892H) | `39,529,386` |
+| `A(45, 8, 8)` | `9099` Por | **`9625`** | **`+526`** | reclaim | [`codes/a45.8.8.9625H`](codes/a45.8.8.9625H) | `46,315,500` |
+| `A(41, 8, 8)` | `5079` Por | **`5294`** | **`+215`** | new cell | [`codes/a41.8.8.5294H`](codes/a41.8.8.5294H) | `14,010,571` |
 | `A(42, 8, 7)` | `1906` Por | **`2099`** | **`+193`** | new cell | [`codes/a42.8.7.2099H`](codes/a42.8.7.2099H) | `2,201,851` |
-| `A(47, 8, 7)` | `2644` Pr | **`2786`** | **`+142`** | new cell | [`codes/a47.8.7.2786H`](codes/a47.8.7.2786H) | `3,879,505` |
-| `A(41, 8, 8)` | `5079` Por | **`5192`** | **`+113`** | new cell | [`codes/a41.8.8.5192H`](codes/a41.8.8.5192H) | `13,475,836` |
-| `A(46, 8, 7)` | `2577` Por | **`2689`** | **`+112`** | new cell | [`codes/a46.8.7.2689H`](codes/a46.8.7.2689H) | `3,614,016` |
-| `A(44, 8, 8)` | `8175` Por | **`8215`** | **`+40`** | new cell | [`codes/a44.8.8.8215H`](codes/a44.8.8.8215H) | `33,739,005` |
+| `A(46, 8, 8)` | `10002` Hu | **`10193`** | **`+191`** | new cell | [`codes/a46.8.8.10193H`](codes/a46.8.8.10193H) | `51,943,528` |
+| `A(47, 8, 7)` | `2644` Pr | **`2787`** | **`+143`** | new cell | [`codes/a47.8.7.2787H`](codes/a47.8.7.2787H) | `3,882,291` |
+| `A(39, 8, 8)` | `3424` Lin | **`3550`** | **`+126`** | new cell | [`codes/a39.8.8.3550H`](codes/a39.8.8.3550H) | `6,299,475` |
+| `A(46, 8, 7)` | `2577` Por | **`2694`** | **`+117`** | new cell | [`codes/a46.8.7.2694H`](codes/a46.8.7.2694H) | `3,627,471` |
+| `A(40, 8, 8)` | `4267` Sma | **`4330`** | **`+63`** | new cell | [`codes/a40.8.8.4330H`](codes/a40.8.8.4330H) | `9,372,285` |
+| `A(39, 8, 7)` | `1247` Gh | **`1310`** | **`+63`** | new cell | [`codes/a39.8.7.1310H`](codes/a39.8.7.1310H) | `857,395` |
+| `A(40, 8, 7)` | `1512` Por | **`1561`** | **`+49`** | new cell | [`codes/a40.8.7.1561H`](codes/a40.8.7.1561H) | `1,217,580` |
 | `A(41, 8, 7)` | `1812` Por | **`1847`** | **`+35`** | reclaim | [`codes/a41.8.7.1847H`](codes/a41.8.7.1847H) | `1,704,781` |
-| `A(45, 8, 7)` | `2577` Por | **`2606`** | **`+29`** | new cell | [`codes/a45.8.7.2606H`](codes/a45.8.7.2606H) | `3,394,315` |
+| `A(45, 8, 7)` | `2577` Por | **`2607`** | **`+30`** | new cell | [`codes/a45.8.7.2607H`](codes/a45.8.7.2607H) | `3,396,921` |
+| `A(38, 8, 7)` | `1074` Joy | **`1100`** | **`+26`** | reclaim | [`codes/a38.8.7.1100H`](codes/a38.8.7.1100H) | `604,450` |
 | `A(44, 8, 7)` | `2497` Por | **`2520`** | **`+23`** | new cell | [`codes/a44.8.7.2520H`](codes/a44.8.7.2520H) | `3,173,940` |
-| `A(38, 8, 7)` | `1074` Joy | **`1081`** | **`+7`** | reclaim | [`codes/a38.8.7.1081H`](codes/a38.8.7.1081H) | `583,740` |
+| `A(18, 4, 7)` | `2148` Por | **`2163`** | **`+15`** | new cell | [`codes/a18.4.7.2163H`](codes/a18.4.7.2163H) | `2,338,203` |
 | `A(27, 8, 12)` | `3518` Joy | **`3522`** | **`+4`** | reclaim | [`codes/a27.8.12.3522H`](codes/a27.8.12.3522H) | `6,200,481` |
 | `A(29, 8, 7)` | `374` Ban | **`378`** | **`+4`** | Dec 20 re-attach | [`codes/a29.8.7.378H`](codes/a29.8.7.378H) | `71,253` |
 | `A(43, 8, 7)` | `2250` Por | **`2253`** | **`+3`** | new cell | [`codes/a43.8.7.2253H`](codes/a43.8.7.2253H) | `2,536,878` |
-| `A(40, 8, 7)` | `1512` Por | **`1515`** | **`+3`** | new cell | [`codes/a40.8.7.1515H`](codes/a40.8.7.1515H) | `1,146,855` |
-| `A(43, 8, 8)` | `7451` Por | **`7452`** | **`+1`** | reclaim | [`codes/a43.8.8.7452H`](codes/a43.8.8.7452H) | `27,762,426` |
-| `A(45, 6, 5)` | `1296` Ban | **`1297`** | **`+1`** | upgrade | [`codes/a45.6.5.1297H`](codes/a45.6.5.1297H) | `840,456` |
 | `A(47, 8, 8)` | `11115` Ban | **`11116`** | **`+1`** | upgrade | [`codes/a47.8.8.11116H`](codes/a47.8.8.11116H) | `61,777,170` |
+| `A(43, 8, 8)` | `7451` Por | **`7452`** | **`+1`** | reclaim | [`codes/a43.8.8.7452H`](codes/a43.8.8.7452H) | `27,762,426` |
 | `A(52, 8, 7)` | `4025` Ban | **`4026`** | **`+1`** | upgrade | [`codes/a52.8.7.4026H`](codes/a52.8.7.4026H) | `8,102,325` |
+| `A(45, 6, 5)` | `1296` Ban | **`1297`** | **`+1`** | upgrade | [`codes/a45.6.5.1297H`](codes/a45.6.5.1297H) | `840,456` |
 | `A(29, 12, 14)` | `176` Sta | **`177`** | **`+1`** | new cell (Dec 20) | [`codes/a29.12.14.177H`](codes/a29.12.14.177H) | `15,576` |
 
-**Wave 22 pairs verified:** `219,797,787` across all 19 files (`verify_hex` exhaustive pairwise check on 19/19, 3/3 negative controls rejected, strict `$BASE=16` uppercase fixed-width/sorted/unique/LF audit on 19/19, and Python exhaustive pairwise check on all 12 files with `M <= 3000`). Prior Waves 19–21 hold bounds (`a42.8.8.5392H`, `a43.8.8.6454H`, `a44.8.8.7790H`) are **superseded** by `Por`'s `18:24 GMT` update and subsequently beaten by Wave 22 above. All 19 files in `codes/` match the submission archive byte-for-byte (`codes/SHA256SUMS.txt`).
+**Wave 23 pairs verified:** `297,782,193` across all 24 files (`verify_hex` exhaustive pairwise check on 24/24, 3/3 negative controls rejected, strict `$BASE=16` uppercase fixed-width/sorted/unique/LF audit on 24/24, and independent Python exhaustive pairwise check on all 16 files with `M <= 3600` covering `38,969,002` pairs). Prior Waves 19–22 intermediate hold bounds are **superseded** by Wave 23 above. All 24 files in `codes/` match the submission archive byte-for-byte (`codes/SHA256SUMS.txt`, 72 entries verified).
 
 ---
 
