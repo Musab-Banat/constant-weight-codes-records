@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 (11) & Dec 25 batch (20) **officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`, 27 cells live at `11:51:43 GMT`, **20 surviving** as of `Sat, 26 Dec 2026 23:50:51 GMT` after Dec 26 `Joy`, `Por`, & `Mea` updates); **Wave 26 consolidated follow-up** (24 files, **`+2,623` codewords vs live**, `298,385,109` pairs, projecting **40 unique `Ban` cells**) verified & held locally until Dec 29–30, 2026 email (not pushed or sent yet)
+**Status:** Wave 1 (11) & Dec 25 batch (20) **officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`, 27 cells live at `11:51:43 GMT`, **20 surviving** as of `Sat, 26 Dec 2026 23:50:51 GMT` after Dec 26 `Joy`, `Por`, & `Mea` updates); **Wave 27 consolidated follow-up** (24 files, **`+2,648` codewords vs live**, `298,606,812` pairs, projecting **40 unique `Ban` cells**) verified & held locally until Dec 29–30, 2026 email (not pushed or sent yet)
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -79,19 +79,19 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 
 ---
 
-## Dec 26 Table Publication + Wave 26 Consolidated Follow-Up (24 Files, +2,623 vs Live `23:50 GMT`, Local Hold)
+## Dec 26 Table Publication + Wave 27 Consolidated Follow-Up (24 Files, +2,648 vs Live `23:50 GMT`, Local Hold)
 
 - **Published officially (`Sat, 26 Dec 2026 11:51:43 GMT`):** all 20 records from the Dec 25 email went live on Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`), reaching **27 unique cells live under `Ban`**.
 - **Later Dec 26 table updates (`17:26 GMT`, `18:24:01 GMT`, `23:50:51 GMT`):** `Joy` and `Por` took 5 cells during the day, and `Mea` took 2 additional cells (`A(25,6,11): 8818 -> 8847` and `A(26,8,12): 3111 -> 3140`), leaving **20 surviving live `Ban` cells** (table unchanged on re-check; all 24 follow-up targets remain unbeaten).
-- **Wave 26 consolidated follow-up (held locally until ~Dec 29–30, 2026 — NOT emailed or pushed yet):** core-mixing intensification (`--sparse=50..65 --blsk=4 --blsp=1500 --diffuse=150..250 --2swap=15 --jump=0 --smart=64 --tabu=250000 --tmin=8..10 --tmax=30..32` in `echols_bls.cpp`) cracked **5 Wave 25 peaks** for **`+20` additional hardened codewords** (**`+75` over Wave 23**): `A(46,8,8): 10203 -> 10214 (+11)`, `A(45,8,8): 9639 -> 9644 (+5)`, `A(42,8,7): 2102 -> 2104 (+2)`, `A(44,8,8): 8902 -> 8903 (+1)`, and `A(41,8,8): 5310 -> 5311 (+1)`. Combined total: **24 files, `+2,623` codewords vs. live `Andw.html` (`Sat, 26 Dec 2026 23:50:51 GMT`)**, projecting **40 unique `Ban` cells**:
+- **Wave 27 consolidated follow-up (held locally until ~Dec 29–30, 2026 — NOT emailed or pushed yet):** combining `echols_bls_v3.cpp` (12,000-trial 2-swap solve + `penalty=2` teleport + sparse BLS kicks) and `echols_abls.cpp` (adaptive jump-strength escalation `--blsk=7..10 --blsp=800..1200 --diffuse=250..500 --sparse=20..88`) targeting the most underfilled columns cracked **5 Wave 26 peaks** for **`+25` additional hardened codewords** (**`+100` over Wave 23**): `A(46,8,8): 10214 -> 10223 (+9)`, `A(44,8,8): 8903 -> 8910 (+7)`, `A(45,8,8): 9644 -> 9650 (+6)`, `A(42,8,7): 2104 -> 2106 (+2)`, and `A(41,8,8): 5311 -> 5312 (+1)`. Combined total: **24 files, `+2,648` codewords vs. live `Andw.html` (`Sat, 26 Dec 2026 23:50:51 GMT`)**, projecting **40 unique `Ban` cells**:
 
 | `A(n, d, w)` | Live LB (`23:50 GMT`) | New LB | Gain vs Live | Note | Certificate | Pairs Checked |
 |---|---:|---:|---:|---|---|---:|
-| `A(44, 8, 8)` | `8175` Por | **`8903`** | **`+728`** | new cell | [`codes/a44.8.8.8903H`](codes/a44.8.8.8903H) | `39,627,253` |
-| `A(45, 8, 8)` | `9099` Por | **`9644`** | **`+545`** | reclaim | [`codes/a45.8.8.9644H`](codes/a45.8.8.9644H) | `46,498,546` |
-| `A(41, 8, 8)` | `5079` Por | **`5311`** | **`+232`** | new cell | [`codes/a41.8.8.5311H`](codes/a41.8.8.5311H) | `14,100,705` |
-| `A(46, 8, 8)` | `10002` Hu | **`10214`** | **`+212`** | new cell | [`codes/a46.8.8.10214H`](codes/a46.8.8.10214H) | `52,157,791` |
-| `A(42, 8, 7)` | `1906` Por | **`2104`** | **`+198`** | new cell | [`codes/a42.8.7.2104H`](codes/a42.8.7.2104H) | `2,212,356` |
+| `A(44, 8, 8)` | `8175` Por | **`8910`** | **`+735`** | new cell | [`codes/a44.8.8.8910H`](codes/a44.8.8.8910H) | `39,689,595` |
+| `A(45, 8, 8)` | `9099` Por | **`9650`** | **`+551`** | reclaim | [`codes/a45.8.8.9650H`](codes/a45.8.8.9650H) | `46,556,425` |
+| `A(41, 8, 8)` | `5079` Por | **`5312`** | **`+233`** | new cell | [`codes/a41.8.8.5312H`](codes/a41.8.8.5312H) | `14,106,016` |
+| `A(46, 8, 8)` | `10002` Hu | **`10223`** | **`+221`** | new cell | [`codes/a46.8.8.10223H`](codes/a46.8.8.10223H) | `52,249,753` |
+| `A(42, 8, 7)` | `1906` Por | **`2106`** | **`+200`** | new cell | [`codes/a42.8.7.2106H`](codes/a42.8.7.2106H) | `2,216,565` |
 | `A(47, 8, 7)` | `2644` Pr | **`2787`** | **`+143`** | new cell | [`codes/a47.8.7.2787H`](codes/a47.8.7.2787H) | `3,882,291` |
 | `A(39, 8, 8)` | `3424` Lin | **`3552`** | **`+128`** | new cell | [`codes/a39.8.8.3552H`](codes/a39.8.8.3552H) | `6,306,576` |
 | `A(46, 8, 7)` | `2577` Por | **`2694`** | **`+117`** | new cell | [`codes/a46.8.7.2694H`](codes/a46.8.7.2694H) | `3,627,471` |
@@ -112,7 +112,7 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 | `A(45, 6, 5)` | `1296` Ban | **`1297`** | **`+1`** | upgrade | [`codes/a45.6.5.1297H`](codes/a45.6.5.1297H) | `840,456` |
 | `A(29, 12, 14)` | `176` Sta | **`177`** | **`+1`** | new cell (Dec 20) | [`codes/a29.12.14.177H`](codes/a29.12.14.177H) | `15,576` |
 
-**Wave 26 pairs verified:** `298,385,109` across all 24 files (`verify_hex` exhaustive pairwise check on 24/24, 3/3 negative controls rejected, strict `$BASE=16` uppercase fixed-width/sorted/unique/LF audit on 24/24, and independent Python exhaustive pairwise check on all 16 files with `M <= 3600` covering `38,986,608` pairs). Prior Waves 19–25 intermediate hold bounds are **superseded** by Wave 26 above. All 24 files in `codes/` match the submission archive byte-for-byte (`codes/SHA256SUMS.txt`, 88 entries verified).
+**Wave 27 pairs verified:** `298,606,812` across all 24 files (`verify_hex` exhaustive pairwise check on 24/24, 3/3 negative controls rejected, strict `$BASE=16` uppercase fixed-width/sorted/unique/LF audit on 24/24, and independent Python exhaustive pairwise check on all 16 files with `M <= 3600` covering `38,990,817` pairs). Prior Waves 19–26 intermediate hold bounds are **superseded** by Wave 27 above. All 24 files in `codes/` match the submission archive byte-for-byte (`codes/SHA256SUMS.txt`, 93 entries verified).
 
 ---
 
