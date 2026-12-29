@@ -3,7 +3,7 @@
 **Author:** Mus'ab Banat (Jordan)  
 **Date:** December 19, 2026  
 **Reference Table:** [Andries Brouwer's Table of Binary Constant-Weight Codes](https://aeb.win.tue.nl/codes/Andw.html) (checked `Sat, 19 Dec 2026 14:10:04 GMT`)  
-**Status:** Wave 1 (11) & Dec 25 batch (20) **officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`, 27 cells live at Dec 26 `11:51:43 GMT`, **9 surviving** as of `Mon, 28 Dec 2026 08:17:40 GMT` after `Joy`, `Por`, `Mea`, `McC`, `Ata`, & `Kr` updates); **Wave 34 consolidated follow-up** (26 files strictly beating live, **`+2,239` codewords vs live**, `302,968,827` pairs, projecting **33 unique `Ban` cells**) verified & **emailed Dec 29, 2026** (awaiting reply/listing; not pushed publicly yet)
+**Status:** Waves 1 (11), Dec 25 (20), & **Dec 29 (26, `+2,239` codewords) ALL officially listed** in Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25,29 with 11+20+26 codes.`, **`last-modified: Tue, 29 Dec 2026 08:50:44 GMT`**, **33 unique cells live under `Ban`**!)
 
 > النسخة العربية المبسّطة متوفّرة في [README_AR.md](README_AR.md).
 
@@ -79,11 +79,11 @@ Compared with the live table as of `Mon, 21 Dec 2026 20:43:07 GMT` (re-checked `
 
 ---
 
-## Dec 26–29 Table Updates + Wave 34 Consolidated Follow-Up (26 Files, +2,239 vs Live `Dec 28 08:17 GMT`, Emailed Dec 29)
+## Dec 26–29 Table Updates + Wave 34 Consolidated Follow-Up (26 Files, +2,239 vs Prior Live — **PUBLISHED Dec 29, 2026!**)
 
 - **Published officially (`Sat, 26 Dec 2026 11:51:43 GMT`):** all 20 records from the Dec 25 email went live on Brouwer's table (`Ban: Mus'ab Banat, emails 2026-12-19,25 with 11+20 codes.`), reaching **27 unique cells live under `Ban`**.
 - **Later Dec 26–28 table updates (`Mon, 28 Dec 2026 08:17:40 GMT`, re-verified unchanged `Tue, 29 Dec 2026 07:09 UTC`):** Brouwer published `Kr`'s (`Eli Krenzke`, email `2026-12-24`, 164 new codes) batch across `d=4,6,8,10,12,14`, leaving **9 surviving live `Ban` cells**. We cleanly **dropped** 5 overtaken/tied Wave 28 targets (`A(41,8,8)`, `A(40,8,8)`, `A(39,8,8)`, `A(52,8,7)`, and tied `A(29,8,7)` at `378 Kr`).
-- **Wave 34 consolidated follow-up (**emailed to Brouwer `Tue, 29 Dec 2026` — awaiting reply/listing; NOT pushed publicly yet**):** introduced `echols_abls_v4.cpp` adding **parallel multi-conflict ejection clearing (`eq_hit in {2, 3}`)**, expanded 3-hop ejection budget (`240`), and stronger `2-swap` ridge search (`5000`) on top of Wave 33's penalty-dominant PAWS dislocation-wave weighting. Wave 34 delivered **`+19` additional verified codewords across 4 cells** (breaking the `10250` milestone on `A(46,8,8)` and `2810` on `A(47,8,7)`!):
+- **Wave 34 consolidated follow-up (**OFFICIALLY PUBLISHED `Tue, 29 Dec 2026 08:50:44 GMT`** — `Ban: Mus'ab Banat, emails 2026-12-19,25,29 with 11+20+26 codes.`, **`26/26` exact live match**, **33 unique `Ban` cells live**!):** introduced `echols_abls_v4.cpp` adding **parallel multi-conflict ejection clearing (`eq_hit in {2, 3}`)**, expanded 3-hop ejection budget (`240`), and stronger `2-swap` ridge search (`5000`) on top of Wave 33's penalty-dominant PAWS dislocation-wave weighting. Wave 34 delivered **`+19` additional verified codewords across 4 cells** (breaking the `10250` milestone on `A(46,8,8)` and `2810` on `A(47,8,7)`!):
   - `A(46,8,8)`: `10239 -> 10242 -> 10246 -> 10248 -> 10249 -> 10251` (**`+12` vs W33**, **`+249` vs live `10002 Hu`**; `52,536,375` pairs).
   - `A(45,8,8)`: `9659 -> 9662` (**`+3` vs W33**, **`+563` vs live `9099 Por`**; `46,672,291` pairs).
   - `A(47,8,7)`: `2808 -> 2809 -> 2810 -> 2811` (**`+3` vs W33**, **`+167` vs live `2644 Pr`**; `3,949,455` pairs).
