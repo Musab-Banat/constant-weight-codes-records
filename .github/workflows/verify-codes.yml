@@ -1,0 +1,24 @@
+name: Verify Constant-Weight Codes
+
+on:
+  push:
+    branches: [main]
+    paths: ['codes/**', 'verify/**', 'pre_push_audit.py', '.github/workflows/verify-codes.yml']
+  pull_request:
+    branches: [main]
+    paths: ['codes/**', 'verify/**', 'pre_push_audit.py', '.github/workflows/verify-codes.yml']
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify SHA256SUMS, $BASE=16 format, negative controls & all pairwise Hamming distances
+        run: |
+          set -euo pipefail
+          g++ --version | head -n 1
+          python3 pre_push_audit.py
